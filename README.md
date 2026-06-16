@@ -46,7 +46,7 @@ With this setup:
 <h3>Live EC2 metrics showing CPU utilization, network traffic, and disk operations.</h3>
 
 #### CPU Alarm
-<img src="screenshots/cloudwatch-monitoring- cpu-alarm.png" width="600" alt="CPU Alarm"/>
+<img src="screenshots/cloudwatch-monitoring-cpu-alarm.png" width="600" alt="CPU Alarm"/>
 
 <h3>CPU alarm configured at 80% threshold with SNS email notification action.</h3>
 
