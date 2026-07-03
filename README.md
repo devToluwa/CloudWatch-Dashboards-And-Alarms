@@ -1,6 +1,6 @@
 # CloudWatch Dashboards and Alarms for AWS
 
-**AWS infrastructure monitoring with CloudWatch dashboards, metric alarms, and SNS email notifications — provisioned with Terraform.**
+**AWS infrastructure monitoring with CloudWatch dashboards, metric alarms, and SNS email notifications provisioned with Terraform.**
 
 ## What This Does
 
